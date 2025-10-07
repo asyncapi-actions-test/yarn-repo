@@ -14,6 +14,6 @@
   "dependencies": {
     "@action-test-ash17290/ui": "^0.0.2",
     "@action-test-ash17290/web": "^0.1.3",
-    "source-repo": "^1.1.0"
+    "source-repo": "1.2.2"
   }
 }
