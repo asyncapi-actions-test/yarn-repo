@@ -542,10 +542,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-repo@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "source-repo@npm:1.1.0"
-  checksum: 10c0/9a369c2cd17f17ef46fe7fa208d6a2901174227b91f823cc6ea1c96d352de3de489c6ac4989f193360d98e6a5518f12c3707d315c452862551711363d05ff840
+"source-repo@npm:1.2.2":
+  version: 1.2.2
+  resolution: "source-repo@npm:1.2.2"
+  checksum: 10c0/97b6e6636cdf3f5d7092c14cd69d096319ce1a0984193f8fd161240724e6766c8cb47e5edc13a35eae415e14b2ac20ac768bc66a94e8defbce2743d2964402d9
   languageName: node
   linkType: hard
 
@@ -578,6 +578,6 @@ __metadata:
   dependencies:
     "@action-test-ash17290/ui": "npm:^0.0.2"
     "@action-test-ash17290/web": "npm:^0.1.3"
-    source-repo: "npm:^1.1.0"
+    source-repo: "npm:1.2.2"
   languageName: unknown
   linkType: soft
