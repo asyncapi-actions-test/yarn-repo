@@ -13,7 +13,7 @@
   "packageManager": "yarn@4.9.2",
   "dependencies": {
     "@action-test-ash17290/ui": "1.1.0",
-    "@action-test-ash17290/web": "1.0.0",
+    "@action-test-ash17290/web": "1.1.0",
     "source-repo": "1.2.3"
   }
 }

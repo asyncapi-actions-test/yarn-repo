@@ -5,7 +5,7 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@action-test-ash17290/ui@npm:1.1.0":
+"@action-test-ash17290/ui@npm:1.1.0, @action-test-ash17290/ui@npm:^1.1.0":
   version: 1.1.0
   resolution: "@action-test-ash17290/ui@npm:1.1.0"
   dependencies:
@@ -15,25 +15,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@action-test-ash17290/ui@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "@action-test-ash17290/ui@npm:1.0.0"
+"@action-test-ash17290/web@npm:1.1.0":
+  version: 1.1.0
+  resolution: "@action-test-ash17290/web@npm:1.1.0"
   dependencies:
-    react: "npm:^19.1.0"
-    react-dom: "npm:^19.1.0"
-  checksum: 10c0/3fd7019a0a8c1b68b9f1f7bfe03765dc4dc4957cb47b6cf83a9795b3450e983c56004555e49b1ea6cd3a4c870ac5e7b9792c1aa001464ec1e56bf66f9e4fcd6d
-  languageName: node
-  linkType: hard
-
-"@action-test-ash17290/web@npm:1.0.0":
-  version: 1.0.0
-  resolution: "@action-test-ash17290/web@npm:1.0.0"
-  dependencies:
-    "@action-test-ash17290/ui": "npm:^1.0.0"
+    "@action-test-ash17290/ui": "npm:^1.1.0"
     next: "npm:^15.5.0"
     react: "npm:^19.1.0"
     react-dom: "npm:^19.1.0"
-  checksum: 10c0/9ec6871ab26bd42446aeef3509aebbf7ea2ba87719a98ed18a02bf006acc27ba41df1e67c738f19fd38dea513bf7d0fba3dbc1dec34e3561f02c3f146dca195d
+  checksum: 10c0/e6bbb090b44dee4a2ee2a429456ad1e324463063b6b1602ad8c9928bed5a17c1455dc97b6832f00dd8d256f7d38945480964592e53a5523ae1f5469b992e96e4
   languageName: node
   linkType: hard
 
@@ -587,7 +577,7 @@ __metadata:
   resolution: "yarn-repo@workspace:."
   dependencies:
     "@action-test-ash17290/ui": "npm:1.1.0"
-    "@action-test-ash17290/web": "npm:1.0.0"
+    "@action-test-ash17290/web": "npm:1.1.0"
     source-repo: "npm:1.2.3"
   languageName: unknown
   linkType: soft
