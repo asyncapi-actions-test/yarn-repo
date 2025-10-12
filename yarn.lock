@@ -15,7 +15,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@action-test-ash17290/web@npm:^0.1.3":
+"@action-test-ash17290/web@npm:0.1.3":
   version: 0.1.3
   resolution: "@action-test-ash17290/web@npm:0.1.3"
   dependencies:
@@ -577,7 +577,7 @@ __metadata:
   resolution: "yarn-repo@workspace:."
   dependencies:
     "@action-test-ash17290/ui": "npm:0.0.2"
-    "@action-test-ash17290/web": "npm:^0.1.3"
+    "@action-test-ash17290/web": "npm:0.1.3"
     source-repo: "npm:^1.1.0"
   languageName: unknown
   linkType: soft
